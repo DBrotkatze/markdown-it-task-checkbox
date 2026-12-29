@@ -99,7 +99,7 @@ function endLabel(TokenConstructor) {
 // these next two functions are kind of hacky; probably should really be a
 // true block-level token with .tag=='label'
 function beginWrap(options, TokenConstructor) {
-	var token = new TokenConstructor('checkbox_open', 'div', 0);
+	var token = new TokenConstructor('checkbox_open', 'div', 1);
 	token.attrs = [["class", options.divClass]];
 	return token;
 }
